@@ -1,0 +1,168 @@
+* {
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    width: 100%;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 14%;
+    background: black;
+    height: 60px;
+}
+
+.header-logo p {
+    color: #FFFFFFDE;
+    font-size: 26px;
+}
+
+.header-logo p:hover {
+    cursor: pointer;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    background: black;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    background: black;
+    height: 60px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #FFFFFFDE;
+    margin: 17px;
+    font-size: 16px;
+    font-style: initial;
+}
+
+nav ul li a:hover {
+    cursor: pointer;
+    color: white;
+    transform: 0.5s;
+}
+
+.shadow {
+    height: 60px;
+    width: 100%;
+}
+
+/* Hero-Section */
+
+#Hero-Section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url("./assets/heroSectionImg.png");
+    background-size: cover;
+    background-position: center;
+    height: 260px;
+    color: white;
+    background-attachment: fixed;
+}
+
+.heroSectionh1 {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+}
+
+.heroSectionh1 h1 {
+    font-size: 390.33%;
+}
+
+#Imge-Container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background: #D4C6A5;
+}
+
+.imgSection1 {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: start;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.imgSection2 {
+    width: 34%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 50px;
+}
+
+.imgSection3 {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.img1 {
+    width: 70%;
+
+}
+
+.img1 img {
+    width: 100%;
+    background-size: cover;
+    /* image div ko full cover karegi */
+    background-position: center;
+}
+
+.sec2Img1 {
+    width: 80%;
+}
+
+.sec2Img1 img {
+    width: 100%;
+    background-size: cover;
+    /* image div ko full cover karegi */
+    background-position: center;
+}

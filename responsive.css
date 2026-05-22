@@ -1,0 +1,380 @@
+@media (max-width: 1440px) {
+
+    .heroSectionh1 h1 {
+    font-size: 340.33%;
+}
+}
+
+@media (max-width: 1200px) {
+
+    nav ul li a {
+        font-size: 14px;
+        padding: 6px;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 42px;
+    }
+
+    .heroSectionP p {
+        font-size: 16px;
+        margin: 9px;
+        line-height: 1.4;
+    }
+
+    .latterPenImg img {
+        height: 490px;
+    }
+
+    .latterText {
+        font-size: 14px;
+    }
+
+    #Hero-Section {
+        height: 260px;
+    }
+
+    #Footer {
+        height: 1885px;
+    }
+
+    .forListStyling p {
+        font-size: 18px;
+    }
+
+    .bothFooterSecStyling {
+        height: 1410px;
+    }
+
+    .forFooterMiddleLine {
+        height: 1410px;
+    }
+
+    .forListStyling img {
+        margin: 14px;
+    }
+
+    .latterPenImg {
+        width: 31%;
+    }
+
+
+}
+
+@media (max-width: 992px) {
+
+
+    .header-logo p {
+        font-size: 26px;
+    }
+
+    .header-logo {
+        width: 25%;
+    }
+
+    nav ul li a {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 38px;
+    }
+
+    .heroSectionP {
+        margin-top: 0;
+    }
+
+    .heroSectionP p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .mainLatterImg {
+        height: 460px;
+    }
+
+    .mainLatterImg {
+        align-items: center;
+    }
+
+    .latterPenImg {
+        width: 32%;
+    }
+
+    .latterPenImg img {
+        height: 410px;
+        margin-top: 90px;
+    }
+
+    .latterText {
+        font-size: 16px;
+    }
+
+    /* Footer */
+
+    #Footer {
+        height: 1700px;
+        margin-top: -540px
+    }
+
+    .forListStyling p {
+        font-size: 14px;
+        margin-top: -5px;
+    }
+
+    .forListStyling {
+        width: 95%;
+        font-size: 22px;
+        height: auto;
+    }
+}
+
+@media (max-width:768px) {
+
+    .header-logo p {
+        font-size: 19px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    #navLinks {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: black;
+        flex-direction: column;
+        display: none;
+    }
+
+    #navLinks li {
+        text-align: center;
+        padding: 12px;
+        border-top: 1px solid #333;
+    }
+
+    #navLinks.show {
+        display: flex;
+    }
+
+    nav {
+        justify-content: end;
+    }
+
+    .menu-icon {
+        display: flex;
+        justify-content: center;
+        align-items: anchor-center;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 32px;
+    }
+
+    .heroSectionP p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    #Hero-Section {
+        height: 260px;
+    }
+
+    .latterPenImg {
+        width: 65%;
+    }
+
+    .latterPenImg img {
+        height: 620px;
+    }
+
+    .mainLatterImg {
+        flex-direction: column;
+        align-items: center;
+        height: 1215px;
+    }
+
+    .latterText {
+        width: 70%;
+        height: 470px;
+        font-size: 18px;
+    }
+
+    /* Footer CSS */
+
+    #Footer {
+        flex-direction: column;
+        height: 4100px;
+        margin-top: -460px;
+    }
+
+    .bothFooterSecStyling {
+        height: 2550px;
+        width: 100%;
+        align-items: center;
+
+    }
+
+    .Footer-Section1 {
+        margin-top: 500px;
+    }
+
+    .forListStyling {
+        width: 85%;
+        justify-content: center;
+    }
+
+    .footerImg1 img {
+        height: 750px;
+        margin-top: 195px;
+    }
+
+    .footerImg2 img {
+        height: 360px;
+    }
+
+    .footerImg3 {
+        height: 875px;
+    }
+
+    .footerImg3 img {
+        height: 809px;
+    }
+
+    .forFooterMiddleLine {
+        display: none;
+    }
+
+    .footerImg5 {
+        height: 950px;
+    }
+
+    .footerImg5 img {
+        height: 870px;
+    }
+
+    .footerImg6 {
+        height: 450px;
+    }
+
+    .footerImg6 img {
+        height: 360px;
+    }
+
+    .forListStyling p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header-logo {
+        width: 50%;
+    }
+
+    .header-logo h1 {
+        font-size: 16px;
+    }
+
+        #Hero-Section {
+        height: 400px;
+    }
+
+    .heroSectionh1 {
+    width: 100%;
+    }
+
+    #Hero-Section h1 {
+        font-size: 34px;
+    }
+
+    .heroSectionP {
+    width: 100%;
+    }
+
+    .heroSectionP p {
+        font-size: 16px;
+    }
+
+    nav {
+        justify-content: end;
+    }
+
+    .mainLatterImg {
+        height: auto;
+    }
+
+    .latterPenImg img {
+        height: 468px;
+    }
+
+    #Latter-Section {
+        height: auto;
+    }
+
+    .latterPenImg {
+        width: 100%;
+        height: 475px;
+    }
+
+    .latterText {
+        width: 100%;
+        height: 560px;
+        font-size: 14px;
+        padding: 15px;
+    }
+
+    #Footer {
+        height: 2710px;
+        margin-top: 0px;
+        justify-content: flex-start;
+    }
+
+    .bothFooterSecStyling {
+        height: auto;
+    }
+
+    .footerImg1 img {
+        height: auto;
+        margin-top: 0px;
+    }
+
+        .forListStyling p {
+        font-size: 14px;
+    }
+
+    .Footer-Section1 {
+        margin-top: 45px;
+        justify-content: space-evenly;
+
+    }
+
+    .forListStyling {
+        width: 90%;
+        height: auto;
+    }
+
+        .footerImg2 img {
+        height: 190px;
+    }
+
+        .footerImg6 img {
+        height: 245px;
+    }
+
+        .footerImg5 img {
+        height: auto;
+    }
+
+    .footerImg5 {
+        height: auto;
+    }
+
+    .forListStyling {
+        margin-top: 0;
+    }
+
+}

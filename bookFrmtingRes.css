@@ -1,0 +1,148 @@
+@media (max-width: 1200px) {
+
+    .header-logo p {
+        font-size: 25px;
+    }
+    .heroSectionh1 {
+    width: 90%;
+}
+
+    .heroSectionh1 h1 {
+        font-size: 486.33%;
+    }
+
+    .imgSection1 {
+        height: 2130px;
+    }
+
+    .imgSection2 {
+        margin-top: 50px;
+    }
+
+    .img1 {
+        width: 75%;
+    }
+}
+
+@media (max-width: 992px) {
+    .header-logo p {
+        font-size: 20px;
+    }
+
+    nav ul li a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    #Hero-Section {
+        height: 220px;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 372.33%;
+    }
+
+    .imgSection1 {
+        height: 1360px;
+        margin-top: 50px;
+    }
+
+    .imgSection2 {
+        margin-top: 50px;
+    }
+}
+
+@media (max-width:768px) {
+
+    .header-logo {
+        width: 30%;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    #navLinks {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: black;
+        flex-direction: column;
+        display: none;
+    }
+
+    #navLinks li {
+        text-align: center;
+        padding: 12px;
+        border-top: 1px solid #333;
+    }
+
+    #navLinks.show {
+        display: flex;
+    }
+
+    nav {
+        justify-content: end;
+    }
+
+    .menu-icon {
+        display: flex;
+        justify-content: center;
+        align-items: anchor-center;
+    }
+
+    .heroSectionh1 {
+        width: 90%;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 323.33%;
+    }
+
+    #Imge-Container {
+        flex-direction: column;
+        justify-content: space-evenly;
+        gap: 30px;
+    }
+
+    .imgSection1 {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        gap: 52px;
+    }
+
+    .img1 {
+        width: 70%;
+    }
+
+    .imgSection2 {
+        width: 100%;
+        height: auto;
+        gap: 40px;
+    }
+
+    .sec2Img1 {
+        width: 70%;
+    }
+
+    .imgSection3 {
+        align-items: center;
+        width: 100%;
+        height: auto;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .header-logo {
+        width: 70%;
+    }
+
+    .heroSectionh1 h1 {
+        font-size: 200.33%;
+    }
+}

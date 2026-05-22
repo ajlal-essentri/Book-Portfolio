@@ -1,0 +1,25 @@
+.imgSection1 {
+
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 50px;
+}
+
+.imgSection3 {
+
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 50px;
+}
+
+.imgSection2 {
+    margin-top: 50px;
+}
+
+.sec2Img1 {
+    width: 75%;
+}
+
+.heroSectionh1 h1 {
+    font-size: 475.33%;
+}
